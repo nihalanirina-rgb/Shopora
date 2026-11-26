@@ -1,0 +1,4 @@
+name: Shopora Environment
+values:
+  - key: endpoint
+    value: ''
